@@ -7,4 +7,4 @@ Mes projets d'IA appliquée à la cybersécurité.
 - (la suite viendra au fil des semaines)
 
 ## Auteur
-Ton nom, développeur fullstack, IA et cybersécurité
+GHOST développeur fullstack, IA et cybersécurité
